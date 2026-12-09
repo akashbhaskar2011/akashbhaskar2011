@@ -3,7 +3,7 @@
 **Frontend & Full-Stack Software Engineer** building modern web applications with **React 19**, **Python**, and **Django**, and RESTful APIs.
 
 - 🔭 Currently working as a **Freelance Frontend Developer** for **Ghar Mitra** — building an internal admin dashboard with React 19, Vite, TanStack Router/Query, Tailwind CSS v4, React Hook Form, Zod, and Zustand.
-- 💼 Previously **Analyst Software Engineer at Dentsu Global Services**, where I automated Snowflake-to-report pipelines in Python (cutting prep time from 30–45 mins to 2–3 mins) and built DRF APIs + OpenCV mark-detection workflows for an OMR system.
+- 💼 Previously **Analyst at Dentsu Global Services**, where I automated Snowflake-to-report pipelines in Python (cutting prep time from 30–45 mins to 2–3 mins) and built DRF APIs + OpenCV mark-detection workflows for an OMR system.
 - 🏆 **1st Place — IEEE Programming League** | **200+ LeetCode** & **120+ HackerRank** problems solved.
 - 📫 Reach me at **akashbhaskar.2011@gmail.com**
 
